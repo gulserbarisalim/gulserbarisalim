@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url("arkaplan.gif") center/cover no-repeat;
+    overflow:hidden;
+}
+
+.box{
+    width:430px;
+    min-height:300px;
+    background:white;
+    border-radius:35px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    box-shadow:0 0 40px rgba(0,0,0,.3);
+}
+
+h1{
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+button{
+    width:150px;
+    height:65px;
+    border:none;
+    border-radius:25px;
+    font-size:20px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#yes{
+    background:#3498db;
+    color:white;
+}
+
+#no{
+    background:#e74c3c;
+    color:white;
+}
+
+img{
+    width:300px;
+    border-radius:25px;
+    margin-top:25px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<div class="box">
+
+<div id="content">
+
+<h1>aspm ozr dlrm<br>miyav afft lutfn 🥺</h1>
+
+<div class="buttons">
+<button id="yes" onclick="yesClick()">tm olr 🌹</button>
+
+<button id="no" onclick="noClick()">hyr olmz 💔</button>
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+let noSize = 1;
+let yesSize = 1;
+
+
+function noClick(){
+
+    noSize -= 0.15;
+    yesSize += 0.15;
+
+    document.getElementById("no").style.transform =
+    "scale("+noSize+")";
+
+    document.getElementById("yes").style.transform =
+    "scale("+yesSize+")";
+
+
+    if(noSize <= 0.1){
+
+        document.getElementById("no").style.display="none";
+
+    }
+
+}
+
+
+function yesClick(){
+
+document.getElementById("content").innerHTML=`
+
+<h1>
+ASPM SNI CK SVYRMMMMMM<br>
+OZRDLRM bak bu ard bz ❤️
+</h1>
+
+<img src="resim1.png">
+
+`;
+
+}
+
+</script>
+
+
+</body>
+</html>
